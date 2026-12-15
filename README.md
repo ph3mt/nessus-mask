@@ -3,8 +3,6 @@
 Reversible pseudonymization for Nessus exports: share a scan with an LLM or any external
 tool without exposing host names, IPs, domains or client names, then put the real values back.
 
-
-
 ## Why
 
 Rewriting findings, triaging results or drafting a report with a language model is fast,
