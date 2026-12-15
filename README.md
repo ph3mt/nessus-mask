@@ -3,8 +3,7 @@
 Reversible pseudonymization for Nessus exports: share a scan with an LLM or any external
 tool without exposing host names, IPs, domains or client names, then put the real values back.
 
-> Work in progress. Built with a small team of AI agents (product manager, developer,
-> tester) steered by a human owner: see [docs/agents.md](docs/agents.md).
+
 
 ## Why
 
