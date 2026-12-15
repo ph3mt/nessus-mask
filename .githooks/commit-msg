@@ -1,0 +1,4 @@
+#!/bin/sh
+# Private denylist check on the commit message, see scripts/check_denylist.py
+PY=$(command -v python || command -v python3 || command -v py)
+exec "$PY" scripts/check_denylist.py message "$1"

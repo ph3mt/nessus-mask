@@ -1,0 +1,41 @@
+# Scan data: never commit real scans, maps or term lists
+*.nessus
+*.map.json
+*_anon.xml
+*_anon_mod.xml
+terms.txt
+!tests/**/*.nessus
+!tests/**/*.map.json
+!tests/**/*.xml
+!tests/**/terms.txt
+
+# Secrets and local configuration: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Agent throwaway files
+scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+
+# Node
+node_modules/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
