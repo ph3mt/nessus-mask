@@ -29,8 +29,7 @@ hard-coded path separators, text files opened as UTF-8.
 
 - **Clean repository.** Never write the name of a real employer, client or company anywhere:
   code, examples, fixtures, docs, commit messages, pull requests. Only products the project
-  integrates with may be named. Use fictional names (Acme, Example Corp). A local hook checks
-  a private denylist, see `scripts/check_denylist.py`.
+  integrates with may be named. Use fictional names (Acme, Example Corp).
 - **Invented data only.** Tests and examples never contain real personal data, client data
   or other people's information. Use values reserved for examples where they exist (such as
   `example.com` domains or documentation IP ranges) and fictional names elsewhere.

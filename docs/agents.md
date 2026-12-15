@@ -60,8 +60,7 @@ every phase is logged in docs/runs/NNN-slug.md
   requirement. Nobody grades their own work.
 - **The orchestrator double-checks the pm.** If the pm accepts a run whose report has a
   blocking finding, the pull request is not opened.
-- **Clean repository.** No real company names anywhere, enforced by the agents' rules and by a
-  private local denylist hook.
+- **Clean repository.** No real company names anywhere, enforced by the agents' rules.
 - **One commit per role** (`spec`, `test`, `feat`, `fix`, `docs`) makes each agent's
   contribution easy to audit.
 
@@ -79,13 +78,8 @@ automatically.
 ```bash
 git clone <this repository>
 cd <folder>
-git config core.hooksPath .githooks
 claude
 ```
-
-The git command enables the private denylist hook: put the names that must never appear in
-any repository in `~/.config/progettigit/denylist.txt` (on Windows `~` is `%USERPROFILE%`),
-one per line.
 
 Then, inside Claude Code: `/design`, `/roadmap`, approve it, `/feature`, and `/status`
 whenever you want to know what is going on.
